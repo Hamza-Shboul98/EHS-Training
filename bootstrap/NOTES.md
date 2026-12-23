@@ -96,3 +96,145 @@ changing their original order in the HTML structure.
 
 Bootstrap Grid makes responsive layouts easier to build
 without writing custom CSS media queries for common layouts.
+
+
+---
+
+## Task 3 - Components
+
+### Implemented Components
+
+- Responsive Navbar with hamburger menu.
+- Six responsive service cards.
+- Button variants.
+- Badges.
+- Alerts.
+- Modal.
+- FAQ Accordion.
+- Footer with navigation links and social media icons.
+
+### Bootstrap Component Classes
+
+| Class | Description |
+|---|---|
+| `navbar` | Creates a navigation bar. |
+| `navbar-expand-lg` | Expands the navbar on large screens. |
+| `navbar-toggler` | Creates a mobile navigation toggle. |
+| `collapse` | Controls collapsible content. |
+| `card` | Creates a content card. |
+| `card-img-top` | Displays an image at the top of a card. |
+| `card-body` | Contains the main card content. |
+| `badge` | Displays small status labels. |
+| `alert` | Displays contextual messages. |
+| `modal` | Creates a popup dialog. |
+| `accordion` | Creates collapsible content sections. |
+| `h-100` | Sets the element height to 100%. |
+
+### Bootstrap Icons
+
+Bootstrap Icons 1.11.3 was added using a CDN link.
+
+Social media icons:
+
+- Facebook
+- Instagram
+- LinkedIn
+- GitHub
+
+### Responsive Design
+
+The service cards use the Bootstrap Grid System:
+
+- Mobile: 1 card per row.
+- Tablet: 2 cards per row.
+- Desktop: 3 cards per row.
+
+### Testing
+
+- Responsive navbar tested successfully.
+- Service cards display correctly on desktop and mobile.
+- Modal opens and closes correctly.
+- Footer navigation works correctly.
+
+### Notes
+
+Social media links and service buttons are placeholders
+for demonstration purposes.
+
+### Conclusion
+
+Bootstrap components provide reusable interface elements
+that reduce development time and the need for custom CSS
+and JavaScript.
+
+---
+
+
+
+## Task 4 - Forms & Validation
+
+### Implemented Forms
+
+- Contact Form
+- Login Form
+- Register Form
+
+### Bootstrap Form Classes
+
+| Class | Description |
+|---|---|
+| `form-label` | Styles form labels. |
+| `form-control` | Styles input and textarea elements. |
+| `form-select` | Styles dropdown lists. |
+| `form-check` | Provides a wrapper for checkboxes. |
+| `form-check-input` | Styles checkbox inputs. |
+| `form-check-label` | Styles checkbox labels. |
+| `was-validated` | Displays valid and invalid field styles. |
+| `invalid-feedback` | Displays custom validation messages. |
+
+### Form Validation
+
+A shared JavaScript file (`validation.js`) is used
+to validate all three forms.
+
+- Required field validation.
+- Email format validation.
+- Minimum password length of 8 characters for registration.
+- Password confirmation matching.
+- Required terms and conditions agreement.
+- Optional Remember Me checkbox.
+- Custom Bootstrap validation feedback.
+
+The `checkValidity()` method checks HTML validation rules,
+while `setCustomValidity()` handles password matching.
+
+The `preventDefault()` method prevents actual form submission
+because the forms are currently frontend prototypes.
+
+### Responsive Design
+
+Bootstrap Grid and Flexbox utilities were used to create
+responsive form layouts.
+
+- Mobile: fields are stacked vertically.
+- Tablet: selected fields are displayed side by side.
+- Desktop: forms are centered with appropriate widths.
+
+### Testing
+
+| Form | 375px | 768px | 1440px |
+|---|---|---|---|
+| Contact Form | Passed | Passed | Passed |
+| Login Form | Passed | Passed | Passed |
+| Register Form | Passed | Passed | Passed |
+
+- No horizontal scrolling.
+- Validation messages display correctly on mobile.
+- Navigation between Login and Register works correctly.
+- All functional validation tests passed.
+
+### Notes
+
+The forms use client-side validation only.
+Backend integration and server-side validation will be
+required when connecting the forms to PHP.
