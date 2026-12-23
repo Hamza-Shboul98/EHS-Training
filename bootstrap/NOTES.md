@@ -36,3 +36,63 @@ and the JavaScript bundle.
 
 Bootstrap utility classes help build interfaces quickly
 without writing custom CSS for common styling needs.
+
+---
+
+## Task 2 - Grid System
+
+### Responsive Grid
+
+Bootstrap uses a 12-column grid system to create responsive layouts.
+
+| Class | Description |
+| --- | --- |
+| `row` | Creates a horizontal group of columns. |
+| `col-12` | Takes the full row width on small screens. |
+| `col-md-6` | Takes half the row width from 768px. |
+| `col-lg-4` | Takes one-third of the row width from 992px. |
+
+### Container vs Container-fluid
+
+- `container`: Provides a responsive maximum width based on breakpoints and centers the content.
+- `container-fluid`: Takes 100% of the available width at all screen sizes.
+
+### Gutters
+
+Gutters control the spacing between grid columns and rows.
+
+- `g-3`: Adds horizontal and vertical gutters of 1rem.
+- `g-2`: Adds horizontal and vertical gutters of 0.5rem.
+
+### Nested Rows
+
+A nested row is a row placed inside an existing column.
+It creates a new 12-column grid within the parent column.
+
+### Offset
+
+Offset classes add empty space before a column.
+They can be used to position or center columns.
+
+### Order
+
+Order classes change the visual order of columns without
+changing their original order in the HTML structure.
+
+- `order-1`
+- `order-2`
+- `order-3`
+
+### Responsive Testing
+
+| Screen Width | Columns per Row | Result |
+| --- | --- | --- |
+| 375px | 1 | Passed |
+| 768px | 2 | Passed |
+| 1024px | 3 | Passed |
+| 1440px | 3 | Passed |
+
+### Conclusion
+
+Bootstrap Grid makes responsive layouts easier to build
+without writing custom CSS media queries for common layouts.
