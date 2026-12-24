@@ -1,0 +1,28 @@
+
+:root {
+    --brand-primary: #165A57;
+    --brand-light: #76C9C0;
+    --brand-dark: #183247;
+}
+
+
+.hero {
+    background-color: var(--brand-light);
+    color: var(--brand-dark);
+}
+
+.btn-brand {
+    --bs-btn-color: #fff;
+    --bs-btn-bg: var(--brand-primary);
+    --bs-btn-border-color: var(--brand-primary);
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-bg: var(--brand-dark);
+    --bs-btn-hover-border-color: var(--brand-dark);
+    --bs-btn-active-color: #fff;
+    --bs-btn-active-bg: var(--brand-dark);
+    --bs-btn-active-border-color: var(--brand-dark);
+}
+
+.text-brand {
+    color: var(--brand-primary);
+}
