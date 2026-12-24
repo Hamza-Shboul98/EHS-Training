@@ -296,3 +296,63 @@ required when connecting the forms to PHP.
 
 - [Desktop Screenshot](screenshots/landing-page-desktop.png)
 - [Mobile Screenshot](screenshots/landing-page-mobile.png)
+
+
+
+## Task 6 – Online Store Static Prototype
+
+### Implemented Pages
+
+- `store/products.html` – Product catalog with six responsive cards.
+- `store/product-details.html` – Sample product details page.
+- `store/cart.html` – Shopping cart with an order summary.
+- `store/admin/products.html` – Product management interface.
+
+### Implemented Features
+
+- Responsive navigation bar with hamburger menu.
+- Product images, prices, and category badges.
+- Search input and category dropdown UI.
+- Product details with quantity input.
+- Shopping cart with sample quantities and totals.
+- Responsive product management table.
+- Striped and hoverable table rows.
+- Edit and Delete button placeholders.
+- Add Product modal with form controls.
+- Bootstrap Icons and semantic HTML.
+
+### What I Learned
+
+- How to build a multi-page store interface using Bootstrap.
+- How to create responsive tables using `table-responsive`.
+- How to use `table-striped` and `table-hover`.
+- How to combine Bootstrap forms with modals.
+- How to use relative paths between nested pages.
+- How to maintain a consistent layout across multiple pages.
+
+### Testing
+
+- Desktop layouts: Passed.
+- Mobile layouts (375px): Passed.
+- Product images: Passed.
+- Navigation between pages: Passed.
+- Hamburger menu: Passed.
+- Add Product modal: Passed.
+- Horizontal page overflow: None.
+- Console errors: None.
+
+### Prototype Limitations
+
+This is a static front-end prototype.
+
+- Search and category filtering are UI placeholders.
+- Product details display a sample product.
+- Cart quantities and totals are static.
+- Product creation, editing, and deletion are not connected to a backend.
+- Checkout is disabled.
+- No database integration is implemented.
+
+### Screenshots
+
+- [Desktop Screenshot](screenshots/store-desktop.png)
+- [Mobile Screenshot](screenshots/store-mobile.png)
