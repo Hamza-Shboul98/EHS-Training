@@ -238,3 +238,61 @@ responsive form layouts.
 The forms use client-side validation only.
 Backend integration and server-side validation will be
 required when connecting the forms to PHP.
+
+
+## Task 5 – Rebuild Landing Page with Bootstrap
+
+### Implemented Features
+
+- Responsive navigation bar with hamburger menu.
+- Hero section with original brand colors.
+- Responsive service cards using Bootstrap Grid.
+- About section with a two-column responsive layout.
+- Contact section with a LinkedIn link.
+- Footer with navigation links.
+- Bootstrap Icons.
+- Semantic HTML structure.
+- Minimal custom CSS (26 lines).
+
+### Pure CSS vs Bootstrap
+
+| Aspect | Pure CSS | Bootstrap |
+|---|---|---|
+| Layout | Custom Flexbox | Bootstrap Grid and Flex utilities |
+| Responsiveness | Manual media queries | Responsive breakpoint classes |
+| Spacing | Custom margin and padding | Spacing utility classes |
+| Components | Manually styled | Ready-to-use components |
+| Development Time | More manual styling | Faster implementation |
+| Customization | Full styling control | Utility classes and CSS variables |
+| Maintenance | More custom CSS to maintain | Less custom CSS to maintain |
+
+### What I Learned
+
+- How to rebuild an existing website using Bootstrap.
+- How to create responsive layouts without custom media queries.
+- How to customize Bootstrap buttons using CSS variables.
+- How to preserve brand colors with minimal custom CSS.
+- When to use Bootstrap utilities instead of writing custom CSS.
+
+### Responsive Testing
+
+| Screen Width | Service Cards per Row | Navbar | Result |
+|---|---|---|---|
+| 375px | 1 | Collapsed | Passed |
+| 768px | 2 | Collapsed | Passed |
+| 1024px | 3 | Expanded | Passed |
+| 1440px | 3 | Expanded | Passed |
+
+### Functional Testing
+
+- Navigation links: Passed.
+- Explore Services button: Passed.
+- Hamburger menu: Passed.
+- LinkedIn link: Passed.
+- Horizontal overflow: None.
+- Console errors: None.
+
+### Screenshots
+
+- [Desktop Screenshot](screenshots/landing-page-desktop.png)
+- [Mobile Screenshot](screenshots/landing-page-mobile.png)
